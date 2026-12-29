@@ -1,6 +1,6 @@
 # Sean Davis, PhD. Sport Technology Lab
 
-Static site for Sean F. Davis, Assistant Professor of Sport Management at the University of North Florida.
+Static site for Sean Davis, Assistant Professor of Sport Management at the University of North Florida.
 
 Pages: Home, Research, Publications, Teaching, Work, and About.
 
