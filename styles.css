@@ -187,7 +187,10 @@ footer {
 
 .golf-report .lead { max-width: 40rem; }
 
-.golf-report figure { margin: 1.15rem 0 1.35rem; }
+.golf-report figure {
+  margin: 1.15rem auto 1.35rem;
+  max-width: 720px;
+}
 
 .golf-report img {
   display: block;
@@ -198,7 +201,7 @@ footer {
   border: 1px solid var(--line);
 }
 
-.golf-report figure.tall { max-width: 420px; }
+.golf-report figure.tall { max-width: 360px; }
 
 .golf-report figcaption {
   margin-top: 0.4rem;
@@ -255,5 +258,6 @@ footer {
   h1 { font-size: 24px; }
   .golf-report .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .golf-report .stats dd { font-size: 24px; }
+  .golf-report figure { max-width: 100%; }
   .golf-report figure.tall { max-width: 100%; }
 }
